@@ -1,0 +1,20 @@
+name = "flarestack"
+main = "src/worker.ts"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+
+# D1 Database binding
+[[d1_databases]]
+binding = "DB"
+database_name = "flarestack-db"
+database_id = "def58a2a-c77e-448c-b72d-4e67536b19ee"
+
+# KV namespace for session storage
+[[kv_namespaces]]
+binding = "SESSIONS"
+id = "c273138705cb48c588a9d1d4201d7969"
+
+# Additional KV namespace for general cache
+[[kv_namespaces]]
+binding = "CACHE"
+id = "d791cfcbc8084dabb63ecc7272fb086f"
